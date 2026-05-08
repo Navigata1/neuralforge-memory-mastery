@@ -1,0 +1,63 @@
+{
+  "name": "forge-hivemind",
+  "version": "1.0.0",
+  "description": "Universal Multi-Agent Memory Coordination System — enables multiple agents to share, sync, and collectively improve a unified memory system",
+  "author": "NeuralForge / Island Dev Crew LLC",
+  "license": "MIT",
+  "mode": "sync",
+  "collection": "neuralforge-memory-mastery",
+  "entry": "SKILL.md",
+  "install": "INSTALL_PROMPT.md",
+  "skills": [
+    "skills/registry-manager.md",
+    "skills/consensus-engine.md",
+    "skills/partition-router.md",
+    "skills/sync-gateway.md",
+    "skills/conflict-resolver.md",
+    "skills/collective-learner.md",
+    "skills/memory-engineer.md"
+  ],
+  "scripts": [
+    "scripts/detect-runtime.sh",
+    "scripts/registry-init.sh",
+    "scripts/sync-check.sh",
+    "scripts/conflict-report.sh"
+  ],
+  "templates": [
+    "templates/REGISTRY.md",
+    "templates/AGENT_MANIFEST.md",
+    "templates/CONFLICT_LOG.md",
+    "templates/SYNC_EVENT.md"
+  ],
+  "supported_runtimes": [
+    "openclaw",
+    "claude-code",
+    "hermes",
+    "agent-zero",
+    "nemoclaw",
+    "paperclip",
+    "generic"
+  ],
+  "coordination_model": {
+    "roles": ["CONDUCTOR", "WORKER", "PEER", "OBSERVER"],
+    "merge_strategies": ["conductor-wins", "last-write-wins", "merge-both", "human-review"],
+    "sync_method": "file-based-events",
+    "conflict_escalation": "human-always-available"
+  },
+  "prerequisites": [
+    "forge-genesis OR forge-recall installed on each agent",
+    "shared filesystem access between agents"
+  ],
+  "constraints": {
+    "max_skill_lines": 70,
+    "pointer_first": true,
+    "human_approval_required": true,
+    "max_retry_loops": 3,
+    "min_pattern_agents": 3,
+    "max_pending_events": 50
+  },
+  "related_packages": [
+    "forge-recall",
+    "forge-genesis"
+  ]
+}

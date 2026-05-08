@@ -1,0 +1,54 @@
+{
+  "name": "forge-recall",
+  "version": "1.0.0",
+  "description": "Universal Agent Memory Enhancement System — scans, maps, and surgically enhances existing memory setups against the optimal 6-layer model",
+  "author": "NeuralForge / Island Dev Crew LLC",
+  "license": "MIT",
+  "mode": "enhance",
+  "collection": "neuralforge-memory-mastery",
+  "entry": "SKILL.md",
+  "install": "INSTALL_PROMPT.md",
+  "skills": [
+    "skills/memory-scanner.md",
+    "skills/layer-mapper.md",
+    "skills/gap-filler.md",
+    "skills/lint-runner.md",
+    "skills/hook-installer.md",
+    "skills/index-builder.md",
+    "skills/voice-memory.md",
+    "skills/vision-memory.md",
+    "skills/memory-engineer.md"
+  ],
+  "scripts": [
+    "scripts/detect-runtime.sh",
+    "scripts/backup.sh",
+    "scripts/lint.sh",
+    "scripts/compile.sh"
+  ],
+  "templates": [
+    "templates/MEMORY.md",
+    "templates/daily-note.md",
+    "templates/concept.md",
+    "templates/health-report.md"
+  ],
+  "supported_runtimes": [
+    "openclaw",
+    "claude-code",
+    "hermes",
+    "agent-zero",
+    "nemoclaw",
+    "paperclip",
+    "generic"
+  ],
+  "memory_model": {
+    "layers": 6,
+    "names": ["ROUTING", "CAPTURE", "COMPILE", "DURABLE", "GRAPH", "RECALL"]
+  },
+  "constraints": {
+    "max_skill_lines": 70,
+    "pointer_first": true,
+    "non_destructive": true,
+    "human_approval_required": true,
+    "max_retry_loops": 3
+  }
+}
