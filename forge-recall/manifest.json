@@ -1,6 +1,6 @@
 {
   "name": "forge-recall",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Memory governance: audits, verifies, and surgically enhances any existing agent memory system (native, Anthropic Memory Tool, claude-mem, or custom) against the 6-layer trust rubric — non-destructive, human-approved, vendor-neutral",
   "author": "NeuralForge / Island Dev Crew LLC",
   "license": "MIT",
@@ -17,19 +17,22 @@
     "skills/index-builder.md",
     "skills/voice-memory.md",
     "skills/vision-memory.md",
-    "skills/memory-engineer.md"
+    "skills/memory-engineer.md",
+    "skills/hygiene-linter.md"
   ],
   "scripts": [
     "scripts/detect-runtime.sh",
     "scripts/backup.sh",
     "scripts/lint.sh",
-    "scripts/compile.sh"
+    "scripts/compile.sh",
+    "scripts/hygiene-lint.sh"
   ],
   "templates": [
     "templates/MEMORY.md",
     "templates/daily-note.md",
     "templates/concept.md",
-    "templates/health-report.md"
+    "templates/health-report.md",
+    "templates/hygiene-report.md"
   ],
   "supported_runtimes": [
     "openclaw",
@@ -63,5 +66,9 @@
     "memory governance",
     "trust-scored memory",
     "cross-family memory consensus"
-  ]
+  ],
+  "research_grounding": {
+    "vmg": "arXiv:2604.16548 — Verifiable Memory Governance (five primitives)",
+    "hygiene": "arXiv:2606.24775 — contradiction/staleness benchmark, localized-maintenance 18x rule"
+  }
 }

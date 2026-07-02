@@ -1,3 +1,28 @@
+# FORGE RECALL — Amendment Block v2.1
+# Research-Grounded Governance Hardening
+# Date: July 2, 2026
+# Status: ACTIVE
+
+## PURPOSE
+Implements contradiction + staleness detection with localized remediation:
+- NEW skills/hygiene-linter.md — subject-grouped contradiction detection, expiry/uncompiled
+  staleness passes, unit-level remediation queue (18x rule: never reorganize the store)
+- NEW scripts/hygiene-lint.sh — mechanical candidate surfacing (subjects with >1 active
+  unit, expired valid_until, uncompiled 30d+ captures)
+- NEW templates/hygiene-report.md — human-approvable remediation queue format
+- memory-unit template gains the same governance + hygiene fields as FORGE GENESIS
+- SKILL.md sequence gains step 10 (hygiene pass, runs after lint-runner)
+- Fills the gap lint-runner's CONTRADICTION CHECK specified but lint.sh never implemented
+
+## GROUNDING
+- arXiv:2604.16548 (LTM security survey) — Verifiable Memory Governance: five primitives,
+  security anchored at STORAGE time, never retrofitted at retrieval
+- arXiv:2606.24775 (12-system benchmark) — contradiction resolution tops out at 44.4 EM;
+  stale stores "hallucinate the past"; localized maintenance ~18x cheaper than global reorg
+- Full brief: neuralforge-memory-mastery/docs/memory-frontier-brief-2026-07.html
+
+---
+
 # FORGE RECALL — Amendment Block v2.0
 # The Governance Repositioning
 # Date: July 2, 2026

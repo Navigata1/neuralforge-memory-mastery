@@ -19,6 +19,8 @@ FORGE RECALL scans any AI agent's existing memory setup, maps it against the opt
 
 **Philosophy**: Patch, don't replace. Enhance, don't overwrite.
 
+**v2.1**: adds **contradiction + staleness linting with localized remediation** (`skills/hygiene-linter.md`) — targeting the field's measured failure modes (best benchmarked system resolves contradictions at only 44.4 EM; arXiv:2606.24775).
+
 ## The 6-Layer Memory Model
 
 | Layer | Name | Purpose | Pattern Source |

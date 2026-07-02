@@ -174,12 +174,25 @@ This system synthesizes research and practical implementations from:
 | Alex Finn | Obsidian 4-layer system, mistake tracking, agent-shared workspace |
 | MIT RLM Paper | Context virtualization, dependency graphs, externalized compaction |
 
+## Shipped — v2.1 (research-grounded hardening)
+
+| Delivered | Where | Grounding |
+|-----------|-------|-----------|
+| **VMG — the five governance primitives** (write authorization, provenance, scoped retrieval, rollback, verified forgetting) | `forge-genesis/skills/vmg-guardian.md` + `scripts/vmg-check.sh` + `templates/ACCESS.md` | arXiv:2604.16548 — "security anchored at storage time" |
+| **Contradiction + staleness linting** with localized remediation (the 18× rule) | `forge-recall/skills/hygiene-linter.md` + `scripts/hygiene-lint.sh` | arXiv:2606.24775 — best system scores 44.4 EM on knowledge updates |
+| **Governed memory-unit schema** — provenance, versioning, `subject`/`valid_until`/`superseded_by` | `templates/memory-unit.md` (Genesis + Recall) | both of the above |
+
+📄 **[The Agent Memory Frontier — July 2026 research brief](./docs/memory-frontier-brief-2026-07.html)** — adversarially verified, arXiv-cited; the evidence behind v2.1 and the v2.x aim.
+
 ## Roadmap — v2.x
 
 | Milestone | What it adds |
 |-----------|--------------|
-| **Forge Score** | A portable, quantified trust signal attached to individual memory units — verifiable by any runtime that can read markdown |
-| **PSZN consensus** | Cross-family verification: the same memory unit checked by Claude + GPT + Gemini + DeepSeek before it earns trust |
+| **Lifecycle audit benchmark** | The full Write→Store→Retrieve→Execute→Share→Forget audit suite the security literature explicitly calls for — no existing benchmark covers it |
+| **Forge Score** | A portable, quantified trust signal attached to individual memory units — provenance-weighted, verifiable by any runtime that can read markdown |
+| **PSZN consensus** | Cross-family verification: the same memory unit checked by Claude + GPT + Gemini + DeepSeek before it earns trust; adjudicates the contradictions hygiene-linter escalates |
+| **Hivemind poisoning defenses** | Write-auth + provenance enforcement + quarantine at the sync gateway — memory poisoning propagates through multi-agent exchange |
+| **Experience abstraction** | COMPILE emits reusable skills/lessons, not just summaries (Storage → Reflection → Experience frontier) |
 | **Primitive adapters** | First-class audit targets for Anthropic Memory Tool exports and claude-mem stores — govern what you already run |
 
 *Convergence note: claude-mem independently arrived at the same progressive-disclosure token

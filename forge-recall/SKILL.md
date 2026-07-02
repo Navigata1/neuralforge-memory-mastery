@@ -15,6 +15,8 @@ Agent has existing memory setup that needs assessment and enhancement.
 7. Run `skills/lint-runner.md` → outputs `health-report.md`
 8. Run `skills/hook-installer.md` if Layer 2 (CAPTURE) is missing
 9. Run `skills/index-builder.md` if Layer 1 (ROUTING) is degraded
+10. Run `scripts/hygiene-lint.sh` then `skills/hygiene-linter.md` → hygiene-report.md ★v2.1
+    (contradiction + staleness detection, LOCALIZED remediation — arXiv:2606.24775)
 
 ## AGENT DETECTION
 ```
