@@ -1,28 +1,43 @@
 # NeuralForge Memory Mastery
-## Universal Agent Memory — Three Skills, Any Runtime, Perfect Recall
-### By Island Dev Crew LLC | NeuralForge.FM
+## The Memory Governance Layer — Trust, Verification, and Portability for Agent Memory
+### v2.0 | By Island Dev Crew LLC | NeuralForge.FM
 
 ---
 
-> *"If everything becomes memory, the whole thing gets stupid fast."*
-> 
-> This system makes sure it doesn't.
+> *"Memory primitives are commodities now. Trust in memory is the frontier."*
 
 ---
+
+## The v2.0 Thesis
+
+In ten weeks of 2026, agent memory stopped being a DIY problem. Anthropic shipped a
+generally-available Memory Tool, filesystem-backed Managed Agents Memory, and the
+self-improving Dreaming layer. claude-mem became the default open-source capture engine.
+**The raw "how do we persist memory" question is solved at the primitive layer.**
+
+What no primitive provides — and what this collection is built for — is the layer above:
+
+- **Memory governance** — role separation, human-owned truth, audit trails, lint gates
+- **Trust-scored memory** — is what's stored actually *true*, and how much should an agent trust it?
+- **Cross-family memory consensus** — memory that travels across vendors instead of resetting per ecosystem
+
+Every major memory solution is locked to its ecosystem. Claude's memory doesn't travel to
+GPT, Gemini, or Cursor — and no vendor will ever verify memory *against* its competitors.
+A neutral governance layer is the only credible place for that to live. **This is that layer.**
 
 ## What Is This?
 
-Three distributable skill packages that give **any AI agent** — OpenClaw, Claude Code, Hermes, Agent Zero, Paperclip, NemoClaw, or anything that reads markdown — a complete persistent memory system.
+Three distributable skill packages that give **any AI agent** — OpenClaw, Claude Code, Hermes, Agent Zero, Paperclip, NemoClaw, or anything that reads markdown — a complete *governed* memory system, wrapped around whatever storage primitive is already present.
 
 No vendor lock-in. No vector DB required. No external APIs needed. Just markdown files, shell scripts, and a 6-layer architecture that scales from a single agent to a multi-agent swarm.
 
-## The Three Skills
+## The Three Skills (v2.0 roles)
 
-| Skill | Purpose | When To Use |
-|-------|---------|-------------|
-| [**FORGE RECALL**](./forge-recall/) | Enhance existing memory | Agent already has some memory setup |
-| [**FORGE GENESIS**](./forge-genesis/) | Build from scratch | New agent, no memory system |
-| [**FORGE HIVEMIND**](./forge-hivemind/) | Multi-agent coordination | 2+ agents sharing knowledge |
+| Skill | v2.0 Role | When To Use |
+|-------|-----------|-------------|
+| [**FORGE RECALL**](./forge-recall/) | **Audit + verify** any existing memory system — native, Anthropic's, claude-mem's — against the 6-layer trust rubric, then close the gaps | Agent already has some memory |
+| [**FORGE GENESIS**](./forge-genesis/) | **Stand up a governed memory layer** that wraps whatever primitive is present | New agent, no memory system |
+| [**FORGE HIVEMIND**](./forge-hivemind/) | **Cross-vendor, cross-family memory consensus** with a trust trail on every shared unit | 2+ agents sharing knowledge |
 
 ```
          ┌─────────────────────┐
@@ -158,6 +173,19 @@ This system synthesizes research and practical implementations from:
 | Jack Roberts | Pinecone vectorized memory, semantic search, cross-platform sharing |
 | Alex Finn | Obsidian 4-layer system, mistake tracking, agent-shared workspace |
 | MIT RLM Paper | Context virtualization, dependency graphs, externalized compaction |
+
+## Roadmap — v2.x
+
+| Milestone | What it adds |
+|-----------|--------------|
+| **Forge Score** | A portable, quantified trust signal attached to individual memory units — verifiable by any runtime that can read markdown |
+| **PSZN consensus** | Cross-family verification: the same memory unit checked by Claude + GPT + Gemini + DeepSeek before it earns trust |
+| **Primitive adapters** | First-class audit targets for Anthropic Memory Tool exports and claude-mem stores — govern what you already run |
+
+*Convergence note: claude-mem independently arrived at the same progressive-disclosure token
+math this collection specified (index-first ~50–100 tokens, detail-on-demand ~500–1000).
+When independent teams converge on the same design under the same constraints, the pattern
+is real.*
 
 ## License
 

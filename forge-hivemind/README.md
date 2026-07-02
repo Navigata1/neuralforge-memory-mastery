@@ -1,8 +1,15 @@
 # FORGE HIVEMIND — The Synchronizer
 ## Universal Multi-Agent Memory Coordination System
-### Version 1.0.0 | NeuralForge Memory Mastery Collection
+### Version 2.0.0 | NeuralForge Memory Mastery Collection · The Memory Governance Layer
 
 ---
+
+> **v2.0 — THE GOVERNANCE REFRAME.** Every major memory solution is locked to its ecosystem —
+> Claude's memory doesn't travel to GPT, Gemini, or Cursor, and no vendor will ever verify
+> memory *against* its competitors. FORGE HIVEMIND v2.0 is repositioned as the *cross-family
+> consensus layer*: multiple agents — across runtimes AND model families — share memory units
+> through a registry with conflict resolution, sync verification, and a trust trail on every
+> unit. Cross-vendor consensus is only credible from a neutral layer. This is that layer.
 
 ## What It Does
 

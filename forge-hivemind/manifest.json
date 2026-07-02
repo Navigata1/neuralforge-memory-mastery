@@ -1,7 +1,7 @@
 {
   "name": "forge-hivemind",
-  "version": "1.0.0",
-  "description": "Universal Multi-Agent Memory Coordination System — enables multiple agents to share, sync, and collectively improve a unified memory system",
+  "version": "2.0.0",
+  "description": "Memory governance: cross-agent and cross-family memory consensus — shared registry, conflict resolution, sync verification, and a portable trust trail on every memory unit; vendor-neutral by design",
   "author": "NeuralForge / Island Dev Crew LLC",
   "license": "MIT",
   "mode": "sync",
@@ -39,8 +39,18 @@
     "generic"
   ],
   "coordination_model": {
-    "roles": ["CONDUCTOR", "WORKER", "PEER", "OBSERVER"],
-    "merge_strategies": ["conductor-wins", "last-write-wins", "merge-both", "human-review"],
+    "roles": [
+      "CONDUCTOR",
+      "WORKER",
+      "PEER",
+      "OBSERVER"
+    ],
+    "merge_strategies": [
+      "conductor-wins",
+      "last-write-wins",
+      "merge-both",
+      "human-review"
+    ],
     "sync_method": "file-based-events",
     "conflict_escalation": "human-always-available"
   },
@@ -59,5 +69,11 @@
   "related_packages": [
     "forge-recall",
     "forge-genesis"
+  ],
+  "positioning": "memory-governance",
+  "vocabulary": [
+    "memory governance",
+    "trust-scored memory",
+    "cross-family memory consensus"
   ]
 }

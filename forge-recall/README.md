@@ -1,8 +1,17 @@
 # FORGE RECALL — The Enhancer
 ## Universal Agent Memory Enhancement System
-### Version 1.0.0 | NeuralForge Memory Mastery Collection
+## *Audit, verify, and enhance ANY existing agent memory — yours, Anthropic’s, or claude-mem’s*
+### Version 2.0.0 | NeuralForge Memory Mastery Collection · The Memory Governance Layer
 
 ---
+
+> **v2.0 — THE GOVERNANCE REFRAME.** Memory primitives are commodities now — Anthropic's
+> Memory Tool is GA, Managed Agents Memory is in beta, claude-mem owns the OSS capture lane.
+> **Trust in memory is not a commodity.** FORGE RECALL v2.0 is repositioned as the *audit and
+> verification layer*: point it at ANY existing memory system — a hand-rolled setup, Anthropic's
+> filesystem memory, a claude-mem store — and it maps what's there against the 6-layer model,
+> scores each layer's health, and surgically closes the gaps. You keep your primitive.
+> RECALL makes it *governed*: auditable, linted, human-approved, portable.
 
 ## What It Does
 

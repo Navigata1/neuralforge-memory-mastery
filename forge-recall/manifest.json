@@ -1,7 +1,7 @@
 {
   "name": "forge-recall",
-  "version": "1.0.0",
-  "description": "Universal Agent Memory Enhancement System — scans, maps, and surgically enhances existing memory setups against the optimal 6-layer model",
+  "version": "2.0.0",
+  "description": "Memory governance: audits, verifies, and surgically enhances any existing agent memory system (native, Anthropic Memory Tool, claude-mem, or custom) against the 6-layer trust rubric — non-destructive, human-approved, vendor-neutral",
   "author": "NeuralForge / Island Dev Crew LLC",
   "license": "MIT",
   "mode": "enhance",
@@ -42,7 +42,14 @@
   ],
   "memory_model": {
     "layers": 6,
-    "names": ["ROUTING", "CAPTURE", "COMPILE", "DURABLE", "GRAPH", "RECALL"]
+    "names": [
+      "ROUTING",
+      "CAPTURE",
+      "COMPILE",
+      "DURABLE",
+      "GRAPH",
+      "RECALL"
+    ]
   },
   "constraints": {
     "max_skill_lines": 70,
@@ -50,5 +57,11 @@
     "non_destructive": true,
     "human_approval_required": true,
     "max_retry_loops": 3
-  }
+  },
+  "positioning": "memory-governance",
+  "vocabulary": [
+    "memory governance",
+    "trust-scored memory",
+    "cross-family memory consensus"
+  ]
 }
